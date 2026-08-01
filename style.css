@@ -157,9 +157,6 @@ background-color:#ee4266;
     padding:10px;
     border-radius: 20px;
     box-shadow: 2px 6px 6px #000814 ;
-    animation: bounce 0s ease 0.5 2;
-    animation: shake 0s ease 0.5 2;
-    animation: pulse 0s ease 0.5s 2;
 }
 
 @keyframes pulse {
