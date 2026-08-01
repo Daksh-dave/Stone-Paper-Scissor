@@ -159,18 +159,15 @@ background-color:#ee4266;
     box-shadow: 2px 6px 6px #000814 ;
 }
 
-@keyframes pulse {
-    0% {
-        transform: scale(1);
-    }
-
-    50% {
-        transform: scale(1.4);
-    }
-
-    100% {
-        transform: scale(1);
-    }
+@keyframes inout{
+   from{ transform: scale(1);
+}
+50% {
+    transform: scale(1.2);
+}
+to {
+    transform: scale(1);
+}
 }
 
 @keyframes bounce {

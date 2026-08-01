@@ -46,7 +46,7 @@ if(parity===1){
         massage.innerText = " It's Draw , Press to Play Again";
         massage.style.backgroundColor="#ffd60a";
         massage.style.boxShadow="2px 6px 6px #ffc300";
-        massage.style.animation="pulse 2s ease-in 0ss 100";
+        massage.style.animation="inout 1s ease-in-out 0s 100";
      }
 
 
